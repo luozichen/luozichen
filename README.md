@@ -24,4 +24,3 @@ I'm Zichen (罗子辰). I like physics.
 
 📫 **More about me**:
 * [Website](https://luozichen.github.io)
-* [Neon Connect (A vibecoded project)](https://luozichen.pythonanywhere.com)
